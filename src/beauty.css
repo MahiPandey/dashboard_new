@@ -1,0 +1,108 @@
+.beauty-container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 30px 20px;
+  font-family: Arial, sans-serif;
+}
+
+.back-btn {
+  background: transparent;
+  border: 1px solid #aaa;
+  padding: 6px 14px;
+  border-radius: 6px;
+  margin-bottom: 15px;
+  cursor: pointer;
+}
+
+.beauty-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 20px;
+}
+
+.beauty-nav a {
+  margin: 0 20px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.beauty-title {
+  font-size: 36px;
+  font-weight: 700;
+  margin-top: 30px;
+}
+
+.beauty-sub {
+  color: #666;
+  margin-top: 5px;
+}
+
+.kpi-section {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+  margin-top: 40px;
+}
+
+.kpi-card {
+  background: #fff;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.kpi-card h2 {
+  font-size: 26px;
+  margin-bottom: 8px;
+}
+
+.beauty-description {
+  margin: 30px 0;
+  line-height: 1.5;
+  font-size: 16px;
+  color: #333;
+}
+
+.chart-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.chart-card {
+  background: #fff;
+  height: 220px;
+  border-radius: 14px;
+  padding: 20px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.two-column {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px;
+  margin-top: 40px;
+}
+
+.box {
+  background: #fff;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.insight-box {
+  background: #f5edff;
+  padding: 30px;
+  border-radius: 14px;
+  margin-top: 40px;
+  border-left: 6px solid #a45eff;
+  line-height: 1.6;
+}

@@ -1,0 +1,53 @@
+/* CTA PURPLE SECTION */
+.cta-block {
+  background: #51087e;
+  color: #fff;
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.cta-block h2 {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.cta-block p {
+  font-size: 17px;
+  opacity: 0.9;
+}
+
+.cta-btn {
+  margin-top: 28px;
+  background: #fff;
+  color: #51087e;
+  border: none;
+  padding: 14px 28px;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+
+/* BLACK FOOTER SECTION */
+.main-footer {
+  background: #111;
+  color: #fff;
+  padding: 50px 60px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 40px;
+}
+
+.footer-col h4 {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.footer-col p {
+  margin: 6px 0;
+  font-size: 14px;
+  opacity: 0.9;
+}

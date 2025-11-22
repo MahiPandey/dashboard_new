@@ -1,0 +1,196 @@
+/* GLOBAL */
+body, html {
+  margin: 0;
+  padding: 0;
+  font-family: Inter, sans-serif;
+  background: #f7f7f7;
+  color: #111;
+}
+
+/* MAIN WRAPPER */
+.datum-wrapper {
+  background: #f7f7f7;
+}
+
+/* HEADER */
+header {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 60px;
+  background: #fff;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+header nav {
+  display: flex;
+  gap: 24px;
+}
+
+header nav a {
+  text-decoration: none;
+  color: #111;
+  font-weight: 500;
+}
+
+/* HERO */
+.hero-section {
+  background: #fff;
+  text-align: center;
+  padding: 80px 60px;
+}
+
+.hero-search {
+  width: 60%;
+  padding: 18px 22px;
+  border: 1px solid #ccc;
+  border-radius: 12px;
+  font-size: 18px;
+}
+
+/* KPI GRID */
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  padding: 60px;
+}
+
+.kpi-card {
+  background: #fff;
+  padding: 28px;
+  border-radius: 12px;
+  box-shadow: 0 2px 14px rgba(0,0,0,0.06);
+}
+
+/* DASHBOARD CARDS */
+.dashboard-grid {
+  padding: 60px;
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 28px;
+}
+
+.dashboard-card {
+  background: #fff;
+  padding: 32px;
+  height: 160px;
+  border-radius: 12px;
+  box-shadow: 0 2px 14px rgba(0,0,0,0.06);
+  font-size: 20px;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+}
+
+/* CHARTS */
+.charts-grid {
+  padding: 60px;
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 28px;
+}
+
+.chart-box {
+  background: #fff;
+  padding: 24px;
+  height: 240px;
+  border-radius: 12px;
+  box-shadow: 0 2px 14px rgba(0,0,0,0.06);
+  border: 2px dashed #ccc;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* MARKETS */
+.market-grid {
+  padding: 60px;
+  display: grid;
+  grid-template-columns: repeat(5,1fr);
+  gap: 20px;
+}
+
+.market-item {
+  background: #fff;
+  height: 120px;
+  border-radius: 12px;
+  box-shadow: 0 2px 14px rgba(0,0,0,0.06);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 500;
+  border: 2px dashed #ccc;
+}
+
+/* COMPANIES */
+.company-row {
+  padding: 60px;
+  display: flex;
+  gap: 24px;
+  overflow-x: auto;
+}
+
+.company-card {
+  background: #fff;
+  width: 160px;
+  height: 120px;
+  border-radius: 12px;
+  box-shadow: 0 2px 14px rgba(0,0,0,0.06);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px dashed #ccc;
+}
+
+/* REPORTS */
+.report-row {
+  padding: 60px;
+  display: flex;
+  gap: 24px;
+}
+
+.report-card {
+  background: #fff;
+  width: 300px;
+  height: 160px;
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 2px 14px rgba(0,0,0,0.06);
+  border: 2px dashed #ccc;
+}
+
+/* CTA SECTION */
+.cta-section {
+  background: #51087e;
+  color: #fff;
+  text-align: center;
+  padding: 80px 60px;
+}
+
+.cta-section button {
+  margin-top: 24px;
+  padding: 16px 32px;
+  background: #fff;
+  border: none;
+  color: #51087e;
+  font-weight: 600;
+  font-size: 16px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+/* FOOTER */
+footer {
+  background: #111;
+  color: #fff;
+  padding: 40px 60px;
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 40px;
+}
+
+footer h4 {
+  font-size: 18px;
+  margin-bottom: 10px;
+  font-weight: 600;
+}
